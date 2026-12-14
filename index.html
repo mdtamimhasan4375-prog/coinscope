@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crypto prices, watchlists & portfolio — CoinScope</title><meta name="description" content="CoinScope — track crypto markets, watchlists, alerts and your portfolio in one clean dashboard.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23f5b544'/><text x='50' y='68' font-size='56' text-anchor='middle'>◉</text></svg>">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="ticker"><div class="ticker-track" id="tickerTrack"></div></div>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="logo-mark">◉</span>Coin<em>Scope</em></a>
+<nav class="nav-links" id="navLinks"><a href="index.html" class="active">Home</a><a href="markets.html" class="">Markets</a><a href="converter.html" class="">Converter</a><a href="learn.html" class="">Learn</a><a href="about.html" class="">About</a><a href="faq.html" class="">FAQ</a><a href="contact.html" class="">Contact</a></nav>
+<div class="nav-actions"><button class="icon-btn" id="themeBtn" aria-label="Toggle theme">◐</button>
+<span id="authArea" style="display:flex;gap:10px"></span>
+<button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">☰</button></div>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid"><div>
+<span class="eyebrow">Crypto market tracker</span>
+<h1>See the whole crypto market, <span class="hl">clearly.</span></h1>
+<p class="lead">Live-feeling prices for 24 major assets, watchlists that follow you, price alerts that actually fire, and a portfolio view that shows your real profit and loss — all in one calm dashboard.</p>
+<div class="hero-cta"><a class="btn primary" href="signup.html">Create free account</a><a class="btn" href="markets.html">Explore markets →</a></div>
+<div class="stats"><div class="stat"><b class="num">24</b><span>assets tracked</span></div>
+<div class="stat"><b class="num">2.4M</b><span>monthly readers</span></div>
+<div class="stat"><b class="num">180K</b><span>active portfolios</span></div>
+<div class="stat"><b class="num">4.8★</b><span>user rating</span></div></div></div>
+<div class="hero-img"><img src="images/844124.jpg" alt="Bitcoin, Ethereum and Ripple coins on a dark surface">
+<div class="float-card"><span style="color:#93a4bd;font-size:.82rem">TOTAL MARKET CAP</span><br><b class="num">$3.42T</b> <span class="up num">▲ +2.31%</span><br><span style="color:#93a4bd;font-size:.85rem">BTC dominance 56.2%</span></div></div>
+</div></section>
+<section class="block" style="padding-top:10px"><div class="wrap">
+<div class="section-head"><div><h2>Today's markets</h2><p>Search, filter by category, sort any column, and star coins to build your watchlist. Prices refresh automatically.</p></div>
+<a class="btn" href="markets.html">All markets →</a></div>
+<div class="controls"><div class="grow"><input id="marketSearch" type="search" placeholder="🔍 Search coins — try Bitcoin, SOL, DeFi…"></div>
+<button class="chip" id="watchToggle">★ Watchlist only</button><span id="marketCount" style="color:var(--muted)"></span></div>
+<div class="chips" id="catChips" style="margin-bottom:16px"></div>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>Coin</th><th data-sort="price">Price ⇅</th><th data-sort="h1">1h ⇅</th><th data-sort="h24">24h ⇅</th><th data-sort="d7">7d ⇅</th><th data-sort="mcap">Market cap ⇅</th><th data-sort="vol">Volume ⇅</th><th>Last 7 days</th><th></th></tr></thead>
+<tbody id="marketBody"></tbody></table></div>
+</div></section>
+<section class="block" style="background:var(--bg2)"><div class="wrap">
+<div class="grid3">
+<div class="card"><h3>🚀 Top gainers (24h)</h3><div id="gainers"></div></div>
+<div class="card"><h3>🔥 Most traded</h3><div id="trending"></div></div>
+<div class="card"><h3>🧭 Fear &amp; Greed index</h3><div id="fearGreed"></div></div>
+</div></div></section>
+<section class="block"><div class="wrap">
+<div class="section-head"><div><h2>Everything an investor needs</h2><p>Built for clarity, not clutter.</p></div></div>
+<div class="grid3">
+<div class="card"><div class="feature-icon">📈</div><h3>Interactive charts</h3><p>Every coin page carries a full price chart with 1-day to 1-year ranges, market stats and all-time-high context.</p><a class="btn small" href="coin.html?sym=BTC">See Bitcoin chart</a></div>
+<div class="card"><div class="feature-icon">🔔</div><h3>Price alerts</h3><p>Set a target above or below the current price and CoinScope notifies you the moment it triggers.</p><a class="btn small" href="coin.html?sym=ETH">Set an alert</a></div>
+<div class="card"><div class="feature-icon">🧮</div><h3>Portfolio &amp; P&amp;L</h3><p>Add holdings with your average buy price and watch allocation, total value and profit update in real time.</p><a class="btn small" href="portfolio.html">Open portfolio</a></div>
+<div class="card"><div class="feature-icon">⭐</div><h3>Watchlists</h3><p>Star any asset to pin it to your personal list — saved on your device, ready on every visit.</p><a class="btn small" href="markets.html">Build a watchlist</a></div>
+<div class="card"><div class="feature-icon">🔁</div><h3>Instant converter</h3><p>Convert between any tracked coin and US dollars with live rates and one-tap swapping.</p><a class="btn small" href="converter.html">Try converter</a></div>
+<div class="card"><div class="feature-icon">🎓</div><h3>Learn, properly</h3><p>Plain-English guides on charts, cycles, stablecoins and security — written by our research team.</p><a class="btn small" href="learn.html">Read guides</a></div>
+</div></div></section>
+<section class="block" style="background:var(--bg2)"><div class="wrap hero-grid">
+<img src="images/7567443.jpg" alt="Investor checking crypto charts on a phone beside a laptop" style="border-radius:20px;height:340px;width:100%;object-fit:cover">
+<div><span class="eyebrow">Why CoinScope</span><h2 style="margin-top:14px">Numbers you can trust at a glance</h2>
+<p class="lead">Tabular figures that never jitter, green and red reserved strictly for direction, and every percentage signed — the small disciplines that make a market screen readable under pressure.</p>
+<div class="stats"><div class="stat"><b>5s</b><span>price refresh</span></div><div class="stat"><b>24/7</b><span>market coverage</span></div><div class="stat"><b>100%</b><span>free for individuals</span></div></div>
+<div class="hero-cta"><a class="btn primary" href="signup.html">Start tracking free</a></div></div>
+</div></section>
+<section class="block"><div class="wrap">
+<div class="section-head"><div><h2>From the Learn library</h2><p>New guides every week.</p></div><a class="btn" href="learn.html">All articles →</a></div>
+<div class="grid3" id="learnGrid"></div></div></section></main>
+<footer class="site"><div class="wrap"><div class="footer-grid">
+<div><a class="logo" href="index.html"><span class="logo-mark">◉</span>Coin<em>Scope</em></a>
+<p style="color:var(--muted);max-width:38ch">Clear crypto market tracking for everyday investors — prices, watchlists, alerts and portfolio tools without the noise.</p>
+<form class="newsletter" data-newsletter><input type="email" placeholder="Email for Sunday briefing" aria-label="Email"><button class="btn primary" type="submit">Join</button></form></div>
+<div><h4>Product</h4><a href="markets.html">Markets</a><a href="converter.html">Converter</a><a href="portfolio.html">Portfolio</a><a href="learn.html">Learn</a></div>
+<div><h4>Company</h4><a href="about.html">About us</a><a href="contact.html">Contact</a><a href="faq.html">FAQ</a><a href="signup.html">Create account</a></div>
+<div><h4>Popular coins</h4><a href="coin.html?sym=BTC">Bitcoin</a><a href="coin.html?sym=ETH">Ethereum</a><a href="coin.html?sym=SOL">Solana</a><a href="coin.html?sym=DOGE">Dogecoin</a></div>
+</div><div class="copyright"><span>© <span id="year"></span> CoinScope. Market data is indicative; this is not financial advice. Crypto is volatile — never invest more than you can afford to lose.</span><span>Dhaka · Singapore · Berlin</span></div>
+</div></footer>
+<div id="toasts"></div>
+<script src="data.js"></script><script src="app.js"></script></body></html>

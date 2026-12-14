@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Converter — CoinScope</title><meta name="description" content="CoinScope — track crypto markets, watchlists, alerts and your portfolio in one clean dashboard.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23f5b544'/><text x='50' y='68' font-size='56' text-anchor='middle'>◉</text></svg>">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="ticker"><div class="ticker-track" id="tickerTrack"></div></div>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="logo-mark">◉</span>Coin<em>Scope</em></a>
+<nav class="nav-links" id="navLinks"><a href="index.html" class="">Home</a><a href="markets.html" class="">Markets</a><a href="converter.html" class="active">Converter</a><a href="learn.html" class="">Learn</a><a href="about.html" class="">About</a><a href="faq.html" class="">FAQ</a><a href="contact.html" class="">Contact</a></nav>
+<div class="nav-actions"><button class="icon-btn" id="themeBtn" aria-label="Toggle theme">◐</button>
+<span id="authArea" style="display:flex;gap:10px"></span>
+<button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">☰</button></div>
+</div></header>
+<main><section class="block"><div class="wrap" style="max-width:760px">
+<span class="eyebrow">Converter</span><h1 style="font-size:clamp(2rem,4vw,3rem)">Crypto converter</h1>
+<p class="lead">Convert between any tracked cryptocurrency and US dollars at current CoinScope rates.</p>
+<div class="card" style="margin-top:26px">
+<div class="field"><label>Amount</label><input id="convAmt" type="number" step="any" min="0" value="1"></div>
+<div class="grid2" style="gap:14px"><div class="field"><label>From</label><select id="convFrom"></select></div>
+<div class="field"><label>To</label><select id="convTo"></select></div></div>
+<button class="btn" id="convSwap">⇅ Swap currencies</button>
+<div id="convResult" class="num" style="font-size:1.6rem;font-weight:800;margin:22px 0 6px"></div>
+<div id="convRate" class="num" style="color:var(--muted)"></div></div>
+<div class="grid2" style="margin-top:20px">
+<div class="card"><img src="images/315788.jpg" alt="Golden Bitcoin coin" style="border-radius:12px;height:170px;width:100%;object-fit:cover;margin-bottom:14px"><h3>How rates are set</h3><p>CoinScope aggregates prices across major spot exchanges and updates the converter with the same feed as our market tables.</p></div>
+<div class="card"><img src="images/210607.jpg" alt="Stock exchange price board" style="border-radius:12px;height:170px;width:100%;object-fit:cover;margin-bottom:14px"><h3>Before you trade</h3><p>Exchange fees and spreads mean your executed rate will differ slightly. Always confirm the final quote before confirming any trade.</p></div>
+</div></div></section></main>
+<footer class="site"><div class="wrap"><div class="footer-grid">
+<div><a class="logo" href="index.html"><span class="logo-mark">◉</span>Coin<em>Scope</em></a>
+<p style="color:var(--muted);max-width:38ch">Clear crypto market tracking for everyday investors — prices, watchlists, alerts and portfolio tools without the noise.</p>
+<form class="newsletter" data-newsletter><input type="email" placeholder="Email for Sunday briefing" aria-label="Email"><button class="btn primary" type="submit">Join</button></form></div>
+<div><h4>Product</h4><a href="markets.html">Markets</a><a href="converter.html">Converter</a><a href="portfolio.html">Portfolio</a><a href="learn.html">Learn</a></div>
+<div><h4>Company</h4><a href="about.html">About us</a><a href="contact.html">Contact</a><a href="faq.html">FAQ</a><a href="signup.html">Create account</a></div>
+<div><h4>Popular coins</h4><a href="coin.html?sym=BTC">Bitcoin</a><a href="coin.html?sym=ETH">Ethereum</a><a href="coin.html?sym=SOL">Solana</a><a href="coin.html?sym=DOGE">Dogecoin</a></div>
+</div><div class="copyright"><span>© <span id="year"></span> CoinScope. Market data is indicative; this is not financial advice. Crypto is volatile — never invest more than you can afford to lose.</span><span>Dhaka · Singapore · Berlin</span></div>
+</div></footer>
+<div id="toasts"></div>
+<script src="data.js"></script><script src="app.js"></script></body></html>
